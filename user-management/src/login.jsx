@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import './Login.css';
+import './login.css';
 import { loginUser } from './login';
 
 import { useNavigate } from 'react-router-dom';
